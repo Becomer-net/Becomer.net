@@ -1,0 +1,36 @@
+{
+  "name": "@becomerpackage/sdk",
+  "version": "0.1.0",
+  "description": "Persistent memory API for AI applications — 94.4% LongMemEval, zero tokens per recall",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "node examples/quickstart.js"
+  },
+  "keywords": [
+    "memory", "llm", "ai", "mcp", "claude", "gpt", "openai", "anthropic",
+    "langchain", "persistent-memory", "vector-store", "rag"
+  ],
+  "author": "Obsidex Pvt Limited <hello@becomer.net>",
+  "license": "MIT",
+  "homepage": "https://becomer.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aravind-Becomer-net/Becomer.net"
+  },
+  "bugs": {
+    "url": "https://github.com/Aravind-Becomer-net/Becomer.net/issues",
+    "email": "hello@becomer.net"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}

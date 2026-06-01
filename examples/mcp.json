@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "becomer": {
+      "command": "python",
+      "args": ["-m", "becomer"],
+      "env": {
+        "BECOMER_API_KEY": "bk-your-api-key"
+      }
+    }
+  }
+}
